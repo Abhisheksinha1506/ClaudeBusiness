@@ -1,6 +1,9 @@
- # Agentic Entrepreneurship & AI-First Business Building
+# Agentic Entrepreneurship & AI-First Business Building
 
 A comprehensive collection of frameworks, patterns, and community insights on building and operating real businesses using AI agents — particularly Claude AI — in 2025–2026.
+
+
+![ClaudeBusiness Architecture](docs/architecture.svg)
 
 ## Overview
 
