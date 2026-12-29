@@ -21,52 +21,47 @@
       .wire { stroke: #60a5fa; stroke-width: 2.2; fill: none; marker-end: url(#arrow); }
     </style>
   </defs>
-
   <rect width="1200" height="575" fill="url(#bg)"/>
   <text x="50" y="50" class="title">ClaudeBusiness</text>
-  <text x="50" y="74" class="subtitle">Frameworks, patterns and community insights on building real businesses with AI agents — the &#x27;Agentic Entrepre</text>
-  <rect x="855" y="32" width="84" height="26" class="pill"/><text x="897" y="49" text-anchor="middle" class="pill-text">MD</text>
-
+  <text x="50" y="74" class="subtitle">Frameworks, patterns and community insights on building real businesses with AI agents — the &#x27;Agentic Ent</text>
+  <rect x="855" y="32" width="84" height="26" class="pill"/><text x="897" y="49" text-anchor="middle" class="pill-text">Source</text>
   <text x="50" y="114" class="section">How It Works (80% Human Overview)</text>
   <rect x="50" y="130" width="250" height="175" class="card"/>
-  <text x="70" y="160" class="card-title">1. Repository Root</text>
-  <text x="70" y="186" class="human">Organizes project files,</text>
-  <text x="70" y="207" class="human">docs, and top-level</text>
-  <text x="70" y="228" class="human">entry artifacts.</text>
-  <text x="70" y="284" class="tech">AI_Assisted_Startup_Building</text><rect x="334" y="130" width="250" height="175" class="card"/>
-  <text x="354" y="160" class="card-title">2. Primary Folders</text>
-  <text x="354" y="186" class="human">Groups source, assets,</text>
-  <text x="354" y="207" class="human">or archival snapshots</text>
-  <text x="354" y="228" class="human">by subsystem.</text>
-  <text x="354" y="284" class="tech">Flat / Root Layout</text><rect x="618" y="130" width="250" height="175" class="card"/>
-  <text x="638" y="160" class="card-title">3. File Composition</text>
-  <text x="638" y="186" class="human">Contains structured data,</text>
-  <text x="638" y="207" class="human">binaries, and project</text>
-  <text x="638" y="228" class="human">resources.</text>
-  <text x="638" y="284" class="tech">.md (7)</text><rect x="902" y="130" width="250" height="175" class="card"/>
-  <text x="922" y="160" class="card-title">4. Usage &amp; Preservation</text>
-  <text x="922" y="186" class="human">Ready for inspection,</text>
-  <text x="922" y="207" class="human">build, or historical</text>
-  <text x="922" y="228" class="human">reference.</text>
-  <text x="922" y="284" class="tech">7 files</text>
+  <text x="70" y="160" class="card-title">1. Entry &amp; Interface</text>
+  <text x="70" y="186" class="human">Starts via Root Entry</text>
+  <text x="70" y="207" class="human">and initializes app/runtime</text>
+  <text x="70" y="228" class="human">configuration.</text>
+  <text x="70" y="284" class="tech">Root Entry</text><rect x="334" y="130" width="250" height="175" class="card"/>
+  <text x="354" y="160" class="card-title">2. Core Code Modules</text>
+  <text x="354" y="186" class="human">Executes primary logic:</text>
+  <text x="354" y="207" class="human">docs</text>
+  <text x="354" y="228" class="human">across project modules.</text>
+  <text x="354" y="284" class="tech">0 key symbols found</text><rect x="618" y="130" width="250" height="175" class="card"/>
+  <text x="638" y="160" class="card-title">3. State &amp; Integrations</text>
+  <text x="638" y="186" class="human">Connects to storage, UI,</text>
+  <text x="638" y="207" class="human">or libs: Self-Contained.</text>
+  <text x="638" y="284" class="tech">Self-Contained</text><rect x="902" y="130" width="250" height="175" class="card"/>
+  <text x="922" y="160" class="card-title">4. Audit &amp; Safeguards</text>
+  <text x="922" y="186" class="human">Tests: Missing • CI: Missing</text>
+  <text x="922" y="207" class="human">Finding: No automated test suit</text>
+  <text x="922" y="228" class="human">(8 files, 0.0 MB)</text>
+  <text x="922" y="284" class="tech">Deep Code Audit</text>
   <path d="M 300 218 L 330 218" class="wire"/><path d="M 584 218 L 614 218" class="wire"/><path d="M 868 218 L 898 218" class="wire"/>
-
   <path d="M 390 305 L 390 362" class="wire"/>
   <path d="M 600 305 L 600 362" class="wire"/>
   <path d="M 975 305 L 975 362" class="wire"/>
-
-  <text x="50" y="348" class="section">Technical Foundation (20% Under the Hood)</text>
+  <text x="50" y="348" class="section">Technical Foundation &amp; Deep Audit (20% Under the Hood)</text>
   <rect x="50" y="366" width="350" height="165" class="card-hero"/>
-  <text x="72" y="398" class="card-title">Key Entrypoints</text>
-  <text x="72" y="426" class="human">• Primary: AI_Assisted_Startup_Building_Analy</text>
-  <text x="72" y="448" class="human">• Branch: main</text>
-  <text x="72" y="504" class="tech">0 build/entry files</text><rect x="425" y="366" width="350" height="165" class="card-hero"/>
-  <text x="447" y="398" class="card-title">Folder Structure</text>
-  <text x="447" y="426" class="human">• Top: Flat / Root Layout</text>
-  <text x="447" y="448" class="human">• Root files: 7</text>
-  <text x="447" y="504" class="tech">0 top-level dirs</text><rect x="800" y="366" width="350" height="165" class="card-hero"/>
-  <text x="822" y="398" class="card-title">Repository Scale</text>
-  <text x="822" y="426" class="human">• Total sampled: 7 files</text>
-  <text x="822" y="448" class="human">• Visibility: Public</text>
-  <text x="822" y="504" class="tech">0.0 MB • MD</text>
+  <text x="72" y="398" class="card-title">Discovered Symbols</text>
+  <text x="72" y="426" class="human">• docs</text>
+  <text x="72" y="448" class="human">• Routes/APIs: 0</text>
+  <text x="72" y="504" class="tech">Stack: Source</text><rect x="425" y="366" width="350" height="165" class="card-hero"/>
+  <text x="447" y="398" class="card-title">Dependencies &amp; Infra</text>
+  <text x="447" y="426" class="human">• Integrations: Self-Contained</text>
+  <text x="447" y="448" class="human">• Docker: No • CI: No</text>
+  <text x="447" y="504" class="tech">1 top-level dirs</text><rect x="800" y="366" width="350" height="165" class="card-hero"/>
+  <text x="822" y="398" class="card-title">Audit Findings</text>
+  <text x="822" y="426" class="human">• No automated test suite detected</text>
+  <text x="822" y="448" class="human">• No CI/CD workflow (.github/workflows)</text>
+  <text x="822" y="504" class="tech">8 files • 0.0 MB</text>
 </svg>
